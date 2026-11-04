@@ -5,7 +5,7 @@
 version: "2.4"
 services:
     backend-dev:
-        image: "registry.isl.iar.kit.edu/lec-recording-backend:0c876c043"
+        image: "$REGISTRY_IP:5000/lec-recording-backend:latest"
         restart: always
         #ports:
         #    - "4123:4123"
