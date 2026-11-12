@@ -326,7 +326,7 @@ services:
       - archive:/logs/archive
 
   frontend:
-    image: $REGISTRY_IP:5000/ailt/awsfrontend
+    image: $REGISTRY_IP:5000/ailt/awsfrontend:${FRONTEND_TAG:-latest}
     depends_on:
       - traefik
       - ltapi
